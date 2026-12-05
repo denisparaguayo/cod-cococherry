@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 defined( 'ABSPATH' ) || exit;
 
 /**
@@ -154,6 +154,17 @@ defined( 'ABSPATH' ) || exit;
 					<small class="coco-field-hint"><?php esc_html_e( 'Te enviaremos el comprobante y seguimiento de tu orden.', 'coco-cod' ); ?></small>
 				</div>
 
+				<p class="coco-whatsapp-notice" style="font-size:12px;color:#52606d;line-height:1.45;margin:10px 0 12px;">
+					<?php
+					$privacy_url = function_exists( 'get_privacy_policy_url' ) && get_privacy_policy_url() ? get_privacy_policy_url() : home_url( '/politica-de-privacidad/' );
+					$terms_url   = home_url( '/terminos-y-condiciones/' );
+					printf(
+						wp_kses_post( __( 'Recibirás mensajes de WhatsApp relacionados con el estado de tus pedidos. La frecuencia de estos mensajes puede variar. Se aplicarán tarifas de datos estándar. Consulta nuestra <a href="%1$s" target="_blank" rel="noopener">Política de privacidad</a> y las <a href="%2$s" target="_blank" rel="noopener">Condiciones del servicio</a>.', 'coco-cod' ) ),
+						esc_url( $privacy_url ),
+						esc_url( $terms_url )
+					);
+					?>
+				</p>
 				<div class="coco-step-actions coco-actions-split">
 					<button type="button" class="coco-btn-back" data-goto="1">&larr; <?php esc_html_e( 'Volver', 'coco-cod' ); ?></button>
 					<button type="button" class="coco-btn-next coco-primary-btn" id="coco-go-step-3">
@@ -226,6 +237,17 @@ defined( 'ABSPATH' ) || exit;
 					</div>
 				<?php endif; ?>
 
+				<p class="coco-whatsapp-notice" style="font-size:12px;color:#52606d;line-height:1.45;margin:10px 0 12px;">
+					<?php
+					$privacy_url = function_exists( 'get_privacy_policy_url' ) && get_privacy_policy_url() ? get_privacy_policy_url() : home_url( '/politica-de-privacidad/' );
+					$terms_url   = home_url( '/terminos-y-condiciones/' );
+					printf(
+						wp_kses_post( __( 'Recibirás mensajes de WhatsApp relacionados con el estado de tus pedidos. La frecuencia de estos mensajes puede variar. Se aplicarán tarifas de datos estándar. Consulta nuestra <a href="%1$s" target="_blank" rel="noopener">Política de privacidad</a> y las <a href="%2$s" target="_blank" rel="noopener">Condiciones del servicio</a>.', 'coco-cod' ) ),
+						esc_url( $privacy_url ),
+						esc_url( $terms_url )
+					);
+					?>
+				</p>
 				<div class="coco-step-actions coco-actions-split">
 					<button type="button" class="coco-btn-back" data-goto="2">&larr; <?php esc_html_e( 'Modificar Datos', 'coco-cod' ); ?></button>
 					<button type="submit" class="coco-primary-btn coco-btn-submit" id="coco-btn-submit-order">
