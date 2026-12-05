@@ -1,9 +1,9 @@
-<?php
+﻿<?php
 /**
  * Plugin Name: Coco COD — Pedido Contra Entrega para WooCommerce
  * Plugin URI:  https://github.com/denisparaguayo/cod-cococherry
  * Description: Pedido contra entrega en 3 pasos con ubicación primero, flete en vivo por ciudad, compatibilidad con Dropi y personalización de botones.
- * Version:     1.4.7
+ * Version:     1.4.8
  * Author:      Denis Paraguayo
  * Author URI:  https://github.com/denisparaguayo
  * Text Domain: coco-cod
@@ -19,7 +19,7 @@ defined( 'ABSPATH' ) || exit;
 
 // Versión del Plugin
 if ( ! defined( 'COCO_COD_VERSION' ) ) {
-	define( 'COCO_COD_VERSION', '1.4.7' );
+	define( 'COCO_COD_VERSION', '1.4.8' );
 }
 
 // Rutas base
